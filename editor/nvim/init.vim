@@ -411,27 +411,6 @@ autocmd Filetype typescript,typescriptreact nnoremap <leader>e <Plug>(Prettier)
 
 autocmd Filetype cs let b:match_words = '\s*#\s*region.*$:\s*#\s*endregion'
 
-" https://github.com/OmniSharp/Omnisharp-vim#configuration
-autocmd FileType cs nmap <silent> <buffer> od <Plug>(omnisharp_go_to_definition)
-autocmd FileType cs nmap <silent> <buffer> <leader>osfu <Plug>(omnisharp_find_usages)
-autocmd FileType cs nmap <silent> <buffer> <leader>osfi <Plug>(omnisharp_find_implementations)
-autocmd FileType cs nmap <silent> <buffer> <leader>ospd <Plug>(omnisharp_preview_definition)
-autocmd FileType cs nmap <silent> <buffer> <leader>ospi <Plug>(omnisharp_preview_implementations)
-autocmd FileType cs nmap <silent> <buffer> <leader>ost <Plug>(omnisharp_type_lookup)
-autocmd FileType cs nmap <silent> <buffer> <leader>osd <Plug>(omnisharp_documentation)
-autocmd FileType cs nmap <silent> <buffer> <leader>osfs <Plug>(omnisharp_find_symbol)
-autocmd FileType cs nmap <silent> <buffer> <leader>osfx <Plug>(omnisharp_fix_usings)
-autocmd FileType cs nmap <silent> <buffer> <C-\> <Plug>(omnisharp_signature_help)
-autocmd FileType cs imap <silent> <buffer> <C-\> <Plug>(omnisharp_signature_help)
-
-" Navigate up and down by method/property/field
-" autocmd FileType cs nmap <silent> <buffer> [[ <Plug>(omnisharp_navigate_up)
-" autocmd FileType cs nmap <silent> <buffer> ]] <Plug>(omnisharp_navigate_down)
-" Find all code errors/warnings for the current solution and populate the quickfix window
-autocmd FileType cs nmap <silent> <buffer> <leader>osgcc <Plug>(omnisharp_global_code_check)
-
-autocmd FileType cs nmap <silent> <buffer> <leader>os= <Plug>(omnisharp_code_format)
-
 autocmd FileType cs setlocal tabstop=4
 autocmd FileType cs setlocal shiftwidth=4
 
