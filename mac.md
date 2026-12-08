@@ -13,6 +13,8 @@
   + Remap caps lock key
 - Clone dotfiles repo
 - Set up [ssh keys][github-ssh]
+- Disable `<C-space>` for toggling keyboard layout so that nvim mappings pass
+  through
 
 ## Apps
 
