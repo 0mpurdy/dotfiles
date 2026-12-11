@@ -30,7 +30,15 @@ Comments can include suggested replacements, but simply include them as syntax h
 
 When doing a follow-up review only add a follow up comment to a thread if it is NOT resolved. Do not comment to confirm resolution.
 
-Do not attempt to resolve threads, just report which can be resolved manually by the user. Simple ordered checklist with ✅ or ❌. Each item in the checklist should be labelled with exactly the first 60 or so characters from the first comment on the thread. The list should be in the same order that the comments appear in the PR UI. Skip any comments that are already marked resolved when producing this list.
+Do not attempt to resolve threads, just report which can be resolved manually by the user.
+Simple ordered checklist with ✅ or ❌.
+Each item in the checklist should be labelled with exactly the first 60 or so characters from the first comment on the thread.
+
+Group the list under a heading per review (e.g. "Review submitted 10 Dec 14:55"), newest review first, matching the new GitHub UI.
+Within each review, order by the date the thread's first comment was created, oldest first.
+Number the items continuously across the groups.
+
+Skip any comments that are already marked resolved when producing this list.
 
 Finish your output with
 
